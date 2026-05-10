@@ -1,0 +1,40 @@
+{
+  "name": "@paperclipai/plugin-company-status",
+  "version": "1.0.0",
+  "description": "Company health monitoring plugin for Paperclip — real-time status dashboards, loop detection, auto-pause, and agent context awareness.",
+  "author": "Paperclip Community",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && npm run build:ui",
+    "build:ui": "node scripts/build-ui.mjs",
+    "dev": "paperclip-plugin-dev-server",
+    "typecheck": "tsc --noEmit",
+    "lint": "echo 'No linter configured'"
+  },
+  "dependencies": {
+    "@paperclipai/plugin-sdk": "file:/srv/compose/paperclip/packages/plugins/sdk",
+    "@paperclipai/shared": "file:/srv/compose/paperclip/packages/shared",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "paperclip": {
+    "pluginId": "paperclip.company-status"
+  }
+}

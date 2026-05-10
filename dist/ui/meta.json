@@ -1,0 +1,306 @@
+{
+  "inputs": {
+    "src/ui/StatusOverviewPage.tsx": {
+      "bytes": 7480,
+      "imports": [
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react/jsx-runtime",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "src/ui/CompanyStatusPage.tsx": {
+      "bytes": 9557,
+      "imports": [
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react/jsx-runtime",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "src/ui/DashboardWidget.tsx": {
+      "bytes": 2223,
+      "imports": [
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react/jsx-runtime",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "src/ui/SidebarItem.tsx": {
+      "bytes": 594,
+      "imports": [
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react/jsx-runtime",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "src/ui/SidebarPanel.tsx": {
+      "bytes": 2301,
+      "imports": [
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react/jsx-runtime",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "src/ui/index.tsx": {
+      "bytes": 349,
+      "imports": [
+        {
+          "path": "src/ui/StatusOverviewPage.tsx",
+          "kind": "import-statement",
+          "original": "./StatusOverviewPage.js"
+        },
+        {
+          "path": "src/ui/CompanyStatusPage.tsx",
+          "kind": "import-statement",
+          "original": "./CompanyStatusPage.js"
+        },
+        {
+          "path": "src/ui/DashboardWidget.tsx",
+          "kind": "import-statement",
+          "original": "./DashboardWidget.js"
+        },
+        {
+          "path": "src/ui/SidebarItem.tsx",
+          "kind": "import-statement",
+          "original": "./SidebarItem.js"
+        },
+        {
+          "path": "src/ui/SidebarPanel.tsx",
+          "kind": "import-statement",
+          "original": "./SidebarPanel.js"
+        }
+      ],
+      "format": "esm"
+    }
+  },
+  "outputs": {
+    "dist/ui/index.js.map": {
+      "imports": [],
+      "exports": [],
+      "inputs": {},
+      "bytes": 36035
+    },
+    "dist/ui/index.js": {
+      "imports": [
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react/jsx-runtime",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react/jsx-runtime",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react/jsx-runtime",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react/jsx-runtime",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "@paperclipai/plugin-sdk/ui",
+          "kind": "import-statement",
+          "external": true
+        },
+        {
+          "path": "react/jsx-runtime",
+          "kind": "import-statement",
+          "external": true
+        }
+      ],
+      "exports": [
+        "CompanyStatusPage",
+        "StatusDashboardWidget",
+        "StatusOverviewPage",
+        "StatusSidebarItem",
+        "StatusSidebarPanel"
+      ],
+      "entryPoint": "src/ui/index.tsx",
+      "inputs": {
+        "src/ui/StatusOverviewPage.tsx": {
+          "bytesInOutput": 7879
+        },
+        "src/ui/index.tsx": {
+          "bytesInOutput": 0
+        },
+        "src/ui/CompanyStatusPage.tsx": {
+          "bytesInOutput": 9960
+        },
+        "src/ui/DashboardWidget.tsx": {
+          "bytesInOutput": 2638
+        },
+        "src/ui/SidebarItem.tsx": {
+          "bytesInOutput": 749
+        },
+        "src/ui/SidebarPanel.tsx": {
+          "bytesInOutput": 2665
+        }
+      },
+      "bytes": 24199
+    }
+  }
+}
